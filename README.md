@@ -12,7 +12,7 @@ The cleaned workflow and visualizations provide a reliable foundation for unders
 
 ---
 ## Repository Contents
-- [healthcare_data_analysis2.ipynb](healthcare_data_analysis2(1).ipynb) – Main Jupyter Notebook containing data cleaning, IQR outlier checks, and visualizations.
+- [healthcare_data_analysis2(1).ipynb](healthcare_data_analysis2(1).ipynb) – Main Jupyter Notebook containing data cleaning, IQR outlier checks, and visualizations.
 - [README.md](README.md) – Project documentation, workflow overview, key findings, and limitations.
 - [healthcare_dataset.csv](healthcare_dataset.csv) – Dataset used for analysis.
 ---
