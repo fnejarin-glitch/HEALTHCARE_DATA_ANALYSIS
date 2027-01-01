@@ -11,13 +11,10 @@ This project focuses on analyzing and preprocessing a comprehensive healthcare d
 The cleaned workflow and visualizations provide a reliable foundation for understanding patient demographics, medical condition trends, hospital admission patterns, length of stay, and billing behavior.
 
 ---
-
 ## Repository Contents
-
-* `healthcare_data_analysis2.ipynb` – Main Jupyter Notebook containing data cleaning, IQR outlier checks, feature engineering, and visualizations.
-* `README.md` – Project documentation, workflow overview, key findings, and limitations.
-* Dataset used - healthcare_dataset.csv
-
+- [healthcare_data_analysis2.ipynb](healthcare_data_analysis2.ipynb) – Main Jupyter Notebook containing data cleaning, IQR outlier checks, and visualizations.
+- [README.md](README.md) – Project documentation, workflow overview, key findings, and limitations.
+- [healthcare_dataset.csv](healthcare_dataset.csv) – Dataset used for analysis.
 ---
 
 ## Dataset Information
