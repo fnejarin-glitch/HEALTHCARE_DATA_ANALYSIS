@@ -88,7 +88,7 @@ Created separate charts tailored to each analytical situation using a consistent
 
 1. **Balanced Demographics:** Male (50.0%) and Female (50.0%) patients are evenly represented, with ages from 13 to 89 (average ~51.5 years).
 2. **Uniform Categories:** Medical conditions and admission types appear at relatively even frequencies across the dataset.
-3. **Average Billing by Condition:** Mean billing amounts cluster closely around ~$25,500 across conditions, with Obesity (~$25,859) and Diabetes (~$25,714) slightly higher than Cancer (~$25,206).
+3. **Average Billing by Condition:** Mean billing amounts cluster closely around $25,500 across conditions, with Obesity ($25,859) and Diabetes ($25,714) slightly higher than Cancer ($25,206).
 4. **Negative Billing Records:** 106 records contain negative `Billing Amount` values (down to about `-2008.49`) and are excluded from `billing_df` for financial plots.
 5. **Admission Volume:** Annual admissions stay steady around 10,800–11,200 from 2020–2023, with partial-year counts in 2019 (7,300) and 2024 (3,827).
 6. **Length of Stay & Billing vs. Age:** Length-of-stay distributions are similar across conditions, and billing amounts show a wide spread across ages with no strong linear trend.
